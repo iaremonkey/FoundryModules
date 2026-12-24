@@ -2,12 +2,13 @@
   "id": "gunderholfen-osric",
   "title": "Gunderholfen Mega-Dungeon (ARS / OSRIC)",
   "description": "Complete Foundry VTT ARS (OSRIC) compendium module for the Gunderholfen mega-dungeon: 971 OSRIC-backed NPC & Monster Actors, Priests of Afraah custom class/abilities/spells, 33 interlinked Journals (1,040 pages), 171 RollTables with automatic recursive sub-table rolling, 32 ready-to-play Battlemaps & Outdoor Maps with watertight walls, dynamic lighting, direct room pins, and inter-map Teleportation Regions.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "url": "https://github.com/iaremonkey/FoundryModules/tree/main/gunderholfen-osric",
   "manifest": "https://raw.githubusercontent.com/iaremonkey/FoundryModules/main/gunderholfen-osric/module.json",
-  "download": "https://github.com/iaremonkey/FoundryModules/releases/download/gunderholfen-osric-v1.1.0/gunderholfen-osric.zip",
+  "download": "https://github.com/iaremonkey/FoundryModules/releases/download/gunderholfen-osric-v1.2.0/gunderholfen-osric.zip",
   "bugs": "https://github.com/iaremonkey/GunderholfenFoundry/issues",
   "readme": "https://github.com/iaremonkey/FoundryModules/blob/main/gunderholfen-osric/README.md",
+  "changelog": "https://github.com/iaremonkey/FoundryModules/blob/main/gunderholfen-osric/CHANGELOG.md",
   "authors": [
     {
       "name": "Gunderholfen Foundry ARS Conversion"
